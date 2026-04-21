@@ -6,6 +6,8 @@ public class MainApp {
         BookDAO dao = new BookDAO();
 
         while (true) {
+
+            // Main Menu
             System.out.println("\n--- Library Menu ---");
             System.out.println("1. Add Book");
             System.out.println("2. View Books");
@@ -18,6 +20,7 @@ public class MainApp {
             int choice = sc.nextInt();
 
             switch (choice) {
+                // Add Book
                 case 1:
                     sc.nextLine();
                     System.out.print("Title: ");
@@ -32,10 +35,12 @@ public class MainApp {
                     dao.addBook(new Book(title, author, qty, price));
                     break;
 
+                // View Books
                 case 2:
                     dao.viewBooks();
                     break;
 
+                // Update Book
                 case 3:
                     System.out.print("Book ID: ");
                     int id = sc.nextInt();
@@ -45,6 +50,7 @@ public class MainApp {
                     dao.updateBook(id, newQty);
                     break;
 
+                // Delete Book
                 case 4:
                     System.out.print("Book ID: ");
                     int delId = sc.nextInt();
@@ -52,6 +58,7 @@ public class MainApp {
                     dao.deleteBook(delId);
                     break;
 
+                // Search Book
                 case 5:
                     sc.nextLine();
                     System.out.print("Enter Title: ");
@@ -60,10 +67,12 @@ public class MainApp {
                     dao.searchBook(search);
                     break;
 
+                // Exit
                 case 6:
                     System.exit(0);
                     break;
 
+                // Invalid Choice
                 default:
                     System.out.println("Invalid choice!");
             }

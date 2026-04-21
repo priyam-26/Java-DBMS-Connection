@@ -34,12 +34,11 @@ public class BookDAO {
             while (rs.next()) {
                 System.out.println(
                         "ID: " + rs.getInt("id") + "\n" +
-                        "Title: " + rs.getString("title") + "\n" +
-                        "Author: " + rs.getString("author") + "\n" +
-                        "Quantity: " + rs.getInt("quantity") + "\n" +
-                        "Price: Rs. " + rs.getDouble("price") + "\n" + 
-                        "----------------------------"
-                );
+                                "Title: " + rs.getString("title") + "\n" +
+                                "Author: " + rs.getString("author") + "\n" +
+                                "Quantity: " + rs.getInt("quantity") + "\n" +
+                                "Price: Rs. " + rs.getDouble("price") + "\n" +
+                                "----------------------------");
             }
 
             conn.close();
@@ -85,7 +84,7 @@ public class BookDAO {
         }
     }
 
-    // Search Book (Extra Feature ⭐)
+    // Search Book (Extra Feature)
     public void searchBook(String title) {
         try {
             Connection conn = DBConnection.getConnection();
@@ -99,11 +98,11 @@ public class BookDAO {
             while (rs.next()) {
                 System.out.println(
                         "\n" +
-                            "ID: " + rs.getInt("id") + "\n" +
-                            "Title: " + rs.getString("title") + "\n" +
-                            "Author: " + rs.getString("author") + "\n" +
-                            "Quantity: " + rs.getInt("quantity") + "\n" + "Price: Rs. "
-                            + rs.getDouble("price") + "\n" + "----------------------------");
+                                "ID: " + rs.getInt("id") + "\n" +
+                                "Title: " + rs.getString("title") + "\n" +
+                                "Author: " + rs.getString("author") + "\n" +
+                                "Quantity: " + rs.getInt("quantity") + "\n" + "Price: Rs. "
+                                + rs.getDouble("price") + "\n" + "----------------------------");
             }
 
             conn.close();

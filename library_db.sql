@@ -1,6 +1,10 @@
+-- Create Datebase
 CREATE DATABASE library_db;
+
+-- Use the database
 USE library_db;
 
+-- Create Table
 CREATE TABLE books (
     id INT PRIMARY KEY AUTO_INCREMENT,
     title VARCHAR(100) NOT NULL,
@@ -10,4 +14,5 @@ CREATE TABLE books (
     UNIQUE (title, author)
 );
 
+-- Shows the schema/details of the books table
 DESCRIBE books;

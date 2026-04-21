@@ -6,6 +6,7 @@ public class DBConnection {
             Class.forName("com.mysql.cj.jdbc.Driver");
 
             return DriverManager.getConnection(
+                    // Database credentials
                     "jdbc:mysql://localhost:3307/library_db",
                     "root",
                     "CSE_Squad");
